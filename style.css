@@ -1,0 +1,144 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #f0f0f0;
+}
+
+
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+
+.contenedor-superior {
+    display: flex;
+    flex-direction: row; 
+    height: 60vh;
+    width: 100%;
+}
+
+
+.columna-izquierda {
+    display: flex;
+    flex-direction:column; 
+    width: 85%;
+    height: 100%;
+}
+
+
+#modulo-b {
+    flex: 1; 
+    border-right: 2px solid blue; 
+    padding: 2%; 
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: center;
+    gap: 15px; 
+    background-color: rgb(212, 19, 19);
+}
+
+
+#modulo-d {
+    height: 40%; 
+    background-color: #1377db;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+#modulo-a {
+    width: 15%;
+    background-color: #7df51b;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 15px;
+}
+
+.contenedor-inferior{
+    display: flex;
+    justify-content: ;
+}
+
+#modulo-c {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: space-evenly; 
+    padding: 40px 20px;
+    gap: 20px;
+    background-color: #243864;
+    height: 40vh;
+}
+
+.tarjeta-estado {
+    border: 2px solid #333;
+    padding: 25px;
+    text-align: center;
+    min-width: 180px;
+    background: #f8f9fa;
+    cursor: pointer;
+    transition: transform 0.5s ease, color 0.3s, text-decoration 0.3s;
+}
+
+
+
+.tarjeta-estado .numero {
+    display: block;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+#modulo-e {
+    position: fixed; 
+    bottom: 30px;
+    right: 30px;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%; 
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 1000;
+    transition: all 0.3s ease; 
+}
+
+
+
+.btn-bitacora {
+    margin-top: 15px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+
+
+@keyframes parpadeo {
+    0% { background-color: #ff0; }
+    100% { background-color: #f0f; }
+}
+
+@media (min-width: 800px) {
+    .contenedor-superior {
+        border: 4px solid #333; 
+    }
+}
+
+/*hover pasar por encima
+/*active pulsar
